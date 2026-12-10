@@ -1,0 +1,152 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #cccccc;
+}
+
+h1, h2, h3, p {
+    text-align: center;
+}
+
+h1 {
+    color: #234e8a;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Answer options */
+.option {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: left;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.option:hover {
+    background-color: #eef5ff;
+    border-color: #3976c5;
+}
+
+.option input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+    cursor: pointer;
+}
+
+/* Selected option */
+.option:has(input:checked) {
+    background-color: #e5efff;
+    border-color: #3976c5;
+}
+
+/* Buttons */
+button {
+    padding: 11px 20px;
+    margin: 5px;
+    background-color: #2864a5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #174777;
+}
+
+button:disabled {
+    background-color: #aaaaaa;
+    cursor: not-allowed;
+}
+
+/* Navigation buttons */
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+#previousBtn {
+    background-color: #666666;
+}
+
+#previousBtn:hover {
+    background-color: #444444;
+}
+
+#submitBtn {
+    background-color: #218838;
+}
+
+#submitBtn:hover {
+    background-color: #176b2a;
+}
+
+#questionNumber {
+    color: #2864a5;
+}
+
+.question h3 {
+    text-align: left;
+    line-height: 1.5;
+}
+
+#resultSection {
+    padding: 20px;
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 100%;
+        padding: 15px;
+        margin: 10px auto;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+
+    .navigation button {
+        flex: 1;
+        min-width: 90px;
+    }
+}

@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML CSS JavaScript Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Web Development Quiz</h1>
+        <p>HTML | CSS | JavaScript</p>
+
+        <!-- Student Name Section -->
+        <div id="startSection">
+
+            <h2>Enter Your Name</h2>
+
+            <input type="text" id="studentName"
+                   placeholder="Enter your name">
+
+            <button type="button" onclick="startQuiz()">Start Quiz</button>
+
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quizSection" style="display:none;">
+
+            <h2 id="welcome"></h2>
+
+            <h3 id="questionNumber"></h3>
+
+            <div id="questionContainer"></div>
+
+            <div class="navigation">
+
+                <button type="button" id="previousBtn"
+                        onclick="previousQuestion()">Previous</button>
+
+                <button type="button" id="nextBtn"
+                        onclick="nextQuestion()">Next</button>
+
+                <button type="button" id="submitBtn"
+                        onclick="submitQuiz()">Submit Quiz</button>
+
+            </div>
+
+        </div>
+
+        <!-- Result Section -->
+        <div id="resultSection" style="display:none;">
+
+            <h2>Quiz Result</h2>
+
+            <h3 id="resultName"></h3>
+
+            <h2 id="marks"></h2>
+
+            <p id="percentage"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
